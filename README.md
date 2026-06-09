@@ -34,17 +34,9 @@ be
 
 ### 🌐 Streamlit App
 
-[![Open App](https://img.shields.io/badge/Launch-App-success?style=for-the-badge&logo=streamlit)](YOUR_STREAMLIT_LINK)
+[![Open App](https://img.shields.io/badge/Launch-App-success?style=for-the-badge&logo=streamlit)](https://lstm-rnn-nextwordpredictor.streamlit.app/)
 
 ---
-
-## 🎥 Demo
-
-<p align="center">
-<img src="demo.gif" width="900">
-</p>
-
-> Replace `demo.gif` with your application demo.
 
 ---
 
